@@ -11,8 +11,26 @@ plotly
 torch
 torch-geometric
 pyyaml
-pywin32
+pywin32; sys_platform == "win32"
 python-dotenv>=1.0.0
 geoip2
 streamlit-autorefresh
-pywin32
+pywin32; sys_platform == "win32"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
